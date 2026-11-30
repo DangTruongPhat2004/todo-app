@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo App</title>
+    <script src="app.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <form class="add-form">
+      <label for="name">Tên công việc</label>
+      <input id="name" />
+      <button type="submit">Thêm</button>
+    </form>
+    <div class="filter">
+      <button class="filter-btn" data-filter="all">Tất cả</button>
+      <button class="filter-btn" data-filter="active">Đang làm</button>
+      <button class="filter-btn" data-filter="completed">Đã xong</button>
+    </div>
+    <div class="stats">
+      <span class="count"></span>
+    </div>
+    <ul class="list"></ul>
+  </body>
+</html>
