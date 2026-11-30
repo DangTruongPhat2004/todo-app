@@ -18,7 +18,7 @@ const render = () => {
   const filteredTodos = getFilteredTodos(todos, filter);
 
   btns.forEach((b) => b.classList.remove("selected"));
-  count.textContent = `Còn ${getActive(todos).length} việc chưa xong`;
+  count.textContent = `Còn ${getActive(todos).length} việc chưa xong!`;
 
   const btn = document.querySelector(`[data-filter="${filter}"]`);
   btn.classList.add("selected");
