@@ -31,3 +31,7 @@ todo-app/
 ├── style.css    # định dạng
 └── app.js       # logic: state, render, xử lý sự kiện, localStorage
 ```
+
+## Demo
+
+https://dangtruongphat2004.github.io/todo-app/
