@@ -11,6 +11,7 @@ Dữ liệu được lưu trong `localStorage` của trình duyệt nên tải l
 - Lọc danh sách: **Tất cả**, **Đang làm**, **Đã xong**
 - Đếm số việc chưa xong
 - Tự động lưu vào `localStorage`
+- Giao diện tối giản
 
 ## Cách chạy
 
