@@ -8,6 +8,7 @@ Dữ liệu được lưu trong `localStorage` của trình duyệt nên tải l
 - Thêm công việc mới (bỏ qua nếu ô nhập để trống)
 - Đánh dấu công việc đã xong / chưa xong bằng checkbox (việc đã xong bị gạch ngang)
 - Xóa công việc
+- Xóa tất cả việc đã xong chỉ với một nút (nút chỉ hiện khi có ít nhất một việc đã xong)
 - Lọc danh sách: **Tất cả**, **Đang làm**, **Đã xong**
 - Đếm số việc chưa xong
 - Tự động lưu vào `localStorage`

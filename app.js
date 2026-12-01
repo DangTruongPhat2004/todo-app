@@ -11,6 +11,7 @@ const filterContainer = document.querySelector(".filter");
 const input = document.querySelector("#name");
 const count = document.querySelector(".count");
 const btns = document.querySelectorAll(".filter-btn");
+const deleteDoneBtn = document.querySelector(".delete-done");
 let filter = "all";
 
 const render = () => {
@@ -22,6 +23,12 @@ const render = () => {
 
   const btn = document.querySelector(`[data-filter="${filter}"]`);
   btn.classList.add("selected");
+
+  if (getCompleted(todos).length > 0) {
+    deleteDoneBtn.classList.remove("hidden");
+  } else {
+    deleteDoneBtn.classList.add("hidden");
+  }
 
   filteredTodos.forEach((todo) => {
     const li = document.createElement("li");
@@ -100,6 +107,13 @@ list.addEventListener("click", (e) => {
   } else {
     return;
   }
+  save();
+  render();
+});
+
+deleteDoneBtn.addEventListener("click", (e) => {
+  if (!e.target.closest(".delete-done")) return;
+  todos = getActive(todos);
   save();
   render();
 });
