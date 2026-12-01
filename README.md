@@ -1,4 +1,4 @@
-# Todo App (Clear Done)
+# Todo App — HTML/CSS/JS
 
 Ứng dụng quản lý công việc (to-do list) đơn giản, viết bằng HTML, CSS và JavaScript thuần (không dùng framework).
 Dữ liệu được lưu trong `localStorage` của trình duyệt nên tải lại trang vẫn không bị mất.
@@ -12,6 +12,7 @@ Dữ liệu được lưu trong `localStorage` của trình duyệt nên tải l
 - Lọc danh sách: **Tất cả**, **Đang làm**, **Đã xong**
 - Đếm số việc chưa xong
 - Tự động lưu vào `localStorage`
+- Giao diện tối giản
 
 ## Cách chạy
 
