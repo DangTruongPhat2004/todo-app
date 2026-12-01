@@ -5,3 +5,8 @@
 .selected {
     background-color: #1eff00;
 }
+
+.hidden {
+    display: none;
+}
+
