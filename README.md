@@ -1,4 +1,4 @@
-# Todo App — HTML/CSS/JS
+# Todo App — ứng dụng ghi việc cần làm
 
 Ứng dụng quản lý công việc (to-do list) đơn giản, viết bằng HTML, CSS và JavaScript thuần (không dùng framework).
 Dữ liệu được lưu trong `localStorage` của trình duyệt nên tải lại trang vẫn không bị mất.
