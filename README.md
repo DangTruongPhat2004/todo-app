@@ -16,20 +16,25 @@ Dữ liệu được lưu trong `localStorage` của trình duyệt nên tải l
 
 ## Cách chạy
 
-Không cần cài đặt gì.
+App dùng **ES modules** (`<script type="module">`), nên **không chạy được khi nhấp đúp mở `index.html`** (đường dẫn `file://`). Trình duyệt chặn việc tải module từ `file://` vì lý do bảo mật (CORS), nên cần chạy qua một local server (`http://`).
 
 1. Tải hoặc clone repo về máy.
-2. Mở file `index.html` bằng trình duyệt (Chrome, Edge, Firefox...): nhấp đúp vào file, hoặc kéo thả file vào cửa sổ trình duyệt.
+2. Mở thư mục `todo-app` bằng VS Code.
+3. Cài extension **Live Server**, chuột phải vào `index.html` → **Open with Live Server**.
+4. Trình duyệt sẽ mở trang tại `http://127.0.0.1:5500/` và tự tải lại mỗi khi bạn sửa code.
 
-Nếu dùng VS Code, có thể cài extension **Live Server**, chuột phải vào `index.html` → **Open with Live Server** để trang tự tải lại mỗi khi sửa code.
+Hoặc xem bản đã deploy ở mục [Demo](#demo).
 
 ## Cấu trúc thư mục
 
 ```text
 todo-app/
-├── index.html   # giao diện
+├── index.html   # giao diện, nạp main.js dưới dạng module
 ├── style.css    # định dạng
-└── app.js       # logic: state, render, xử lý sự kiện, localStorage
+├── main.js      # entry: giữ state (todos, filter) và gắn sự kiện
+├── todos.js     # logic thuần (pure functions): thêm, xóa, đánh dấu xong, lọc
+├── storage.js   # đọc/ghi localStorage
+└── ui.js        # render danh sách ra DOM
 ```
 
 ## Demo
